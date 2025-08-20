@@ -1,0 +1,81 @@
+.joke-container {
+    width: 75%;
+    height: 70%;
+    border: 2px solid rgb(200,200,200);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    margin: 30px 0;
+}
+
+.answer-markup, .like-dislike-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.answer-markup *, .like-dislike-buttons * {
+    margin: 10px;
+}
+
+.like-button:hover {
+    background-color: green;
+    transition: background-color 0.3s ease;
+}
+
+.dislike-button:hover {
+    background-color: rgb(255, 60, 60);
+    transition: background-color 0.3s ease;
+}
+
+.submit-answer:hover {
+    background-color: blueviolet;
+    transition: background-color 0.3s ease;
+}
+
+.likes-dislikes-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 100%;
+    font-size: 22px;
+    text-decoration: underline;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.likes-span {
+    color: lightgreen;
+}
+
+.dislikes-span {
+    color: darkred;
+}
+
+.get-answer-button:hover {
+    background-color: red;
+    transition: background-color 0.3s ease;
+}
+
+.span-actual-answer {
+    font-size: 22px;
+    font-weight: bold;
+    color: gold;
+}
+
+.answer-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.answer-div br {
+    height: 5px;
+    max-height: 5px;
+}
